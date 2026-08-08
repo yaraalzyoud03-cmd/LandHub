@@ -1,0 +1,355 @@
+html {
+font-size: 16px;
+}
+
+body {
+margin: 0;
+padding: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f5f7f6;
+color: #26332d;
+}
+
+/* Navbar */
+.navbar {
+background-color: #ffffff;
+border-bottom: 1px solid #e5e7eb;
+padding: 15px 40px;
+}
+
+.navbar-brand {
+font-size: 26px;
+font-weight: bold;
+color: #1f6f4a !important;
+}
+
+.nav-link {
+color: #374151 !important;
+margin-left: 15px;
+}
+
+.nav-link:hover {
+color: #1f6f4a !important;
+}
+
+/* Hero Section */
+.hero {
+background-color: #1f6f4a;
+min-height: 420px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 20px;
+}
+
+.hero-content {
+width: 90%;
+max-width: 800px;
+}
+
+.hero h1 {
+font-size: 48px;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 20px;
+margin-bottom: 30px;
+}
+
+/* Search */
+.search-box {
+display: flex;
+max-width: 650px;
+margin: auto;
+background: white;
+padding: 8px;
+border-radius: 10px;
+}
+
+.search-box input {
+flex: 1;
+border: none;
+outline: none;
+padding: 15px;
+font-size: 16px;
+}
+
+.search-box button {
+border: none;
+background-color: #1f6f4a;
+color: white;
+padding: 0 30px;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.search-box button:hover {
+background-color: #185b3c;
+}
+
+/* Lands Section */
+.lands-section {
+padding: 60px 40px;
+max-width: 1200px;
+margin: auto;
+}
+
+.lands-section h2 {
+text-align: center;
+font-size: 32px;
+margin-bottom: 40px;
+}
+
+.lands-container {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 30px;
+}
+
+/* Land Card */
+.land-card {
+background-color: white;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+transition: transform 0.2s ease;
+}
+
+.land-card:hover {
+transform: translateY(-5px);
+}
+
+.land-image {
+height: 220px;
+background-color: #dce8e1;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #527060;
+font-size: 20px;
+}
+
+.land-info {
+padding: 25px;
+}
+
+.land-info h3 {
+margin-top: 0;
+font-size: 23px;
+}
+
+.land-info p {
+color: #5b665f;
+margin: 8px 0;
+}
+
+.details-button {
+display: inline-block;
+margin-top: 15px;
+background-color: #1f6f4a;
+color: white !important;
+padding: 11px 20px;
+border-radius: 8px;
+text-decoration: none;
+}
+
+.details-button:hover {
+background-color: #185b3c;
+}
+
+/* Footer */
+footer {
+background-color: #ffffff;
+border-top: 1px solid #e5e7eb;
+padding: 20px;
+text-align: center;
+color: #6b7280;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+```
+.navbar {
+    padding: 15px 20px;
+}
+
+.hero {
+    min-height: 350px;
+}
+
+.hero h1 {
+    font-size: 34px;
+}
+
+.hero p {
+    font-size: 17px;
+}
+
+.search-box {
+    flex-direction: column;
+    gap: 8px;
+}
+
+.search-box button {
+    padding: 13px;
+}
+
+.lands-section {
+    padding: 40px 20px;
+}
+
+.lands-container {
+    grid-template-columns: 1fr;
+}
+```
+
+}
+
+/* Bootstrap / ASP.NET defaults */
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+color: var(--bs-secondary-color);
+text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+text-align: start;
+}
+
+/* Land Details Page */
+
+.land-details-page {
+max-width: 1100px;
+margin: 40px auto;
+padding: 0 20px;
+}
+
+.back-button {
+display: inline-block;
+margin-bottom: 20px;
+color: #1f6f4a;
+text-decoration: none;
+font-weight: bold;
+}
+
+.land-details-card {
+background-color: white;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.land-details-image {
+height: 350px;
+background-color: #dce8e1;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #527060;
+font-size: 24px;
+}
+
+.land-details-content {
+padding: 35px;
+}
+
+.land-details-content h1 {
+font-size: 36px;
+margin-bottom: 10px;
+}
+
+.location {
+color: #68736d;
+font-size: 18px;
+}
+
+.land-price {
+font-size: 30px;
+font-weight: bold;
+color: #1f6f4a;
+margin: 25px 0;
+}
+
+.land-data {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 15px;
+margin-bottom: 35px;
+}
+
+.land-data div {
+background-color: #f5f7f6;
+padding: 18px;
+border-radius: 10px;
+}
+
+.land-data strong,
+.land-data span {
+display: block;
+}
+
+.land-data strong {
+margin-bottom: 5px;
+color: #527060;
+}
+
+.land-description {
+margin-bottom: 35px;
+}
+
+.land-description h2,
+.contact-section h2 {
+margin-bottom: 15px;
+}
+
+.land-description p {
+line-height: 1.8;
+color: #5b665f;
+}
+
+.contact-button {
+background-color: #1f6f4a;
+color: white;
+border: none;
+padding: 13px 25px;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.contact-button:hover {
+background-color: #185b3c;
+}
+
+@media (max-width: 768px) {
+
+```
+.land-details-page {
+    margin: 25px auto;
+}
+
+.land-details-image {
+    height: 250px;
+}
+
+.land-details-content {
+    padding: 25px;
+}
+
+.land-details-content h1 {
+    font-size: 28px;
+}
+
+.land-data {
+    grid-template-columns: 1fr;
+}
+
+
+}
+

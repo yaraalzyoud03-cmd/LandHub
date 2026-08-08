@@ -1,0 +1,41 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "LandHub";
+}
+
+<div class="search-box">
+    <input type="text" placeholder="Search by location..." />
+    <button>Search</button>
+</div>
+
+<h2>Featured Lands</h2>
+
+<div class="lands-container">
+
+    <div class="land-card">
+
+        <div class="land-image">
+            <span>Land Plot 886</span>
+        </div>
+
+        <div class="land-info">
+
+            <h3>Land Plot 886</h3>
+
+            <p>📍 Anibeh, Jerash, Jordan</p>
+
+            <p>📐 Area: 1712 m²</p>
+
+            <p>💰 Price: 10 JD / m²</p>
+
+            <a href="/LandDetails" class="details-button">
+                View Details
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
